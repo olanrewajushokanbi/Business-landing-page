@@ -402,15 +402,15 @@ a {
   }
 
   div.contact-container {
-    padding: 10px 0px;
+    padding: 10px 20px;
     grid-template-columns: 1fr;
+    row-gap: 20px;
   }
 
   div.why-choose-us-grid {
     grid-template-columns: 1fr;
-    max-width: 400px;
-    margin: 10px auto;
-    gap: 5px;
+
+    gap: 10px;
   }
 
   div.why-choose-us-details {
